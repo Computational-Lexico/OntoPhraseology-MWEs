@@ -7,11 +7,17 @@ import ast
 from rdflib import Graph, Namespace, Literal, URIRef
 from rdflib.namespace import RDF, RDFS, OWL, DC, DCTERMS, XSD
 from urllib.parse import quote
+from pathlib import Path
 
-DATA_CSV_PATH = "expressions_fr_multilabel_groundtruth_clean.csv"
+# Répertoire contenant le script Python
+BASE_DIR = Path(__file__).resolve().parent
+
+# Chemin vers le fichier de données
+DATA_CSV_PATH = BASE_DIR / "expressions_fr_multilabel_groundtruth_clean.csv"
+
+# URI de l'ontologie
 BASE_URI = "https://github.com/Computational-Lexico/OntoPhraseology-MWEs/ontology#"
 ONTOLOGY_URI = "https://github.com/Computational-Lexico/OntoPhraseology-MWEs/ontology"
-
 st.set_page_config(
     page_title="French Idiomatic Expressions Ontology System",
     layout="wide"
