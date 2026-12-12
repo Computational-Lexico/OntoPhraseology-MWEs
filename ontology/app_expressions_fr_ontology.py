@@ -191,7 +191,7 @@ def construire_owl(dataframe):
         "An OntoLex-Lemon-compatible ontology for Chinese–French phraseological units and multiword expressions.",
         lang="en"
     )))
-    g.add((ONTO, DC.license, Literal("CC BY 4.0")))
+    g.add((ONTO, DCTERMS.license, URIRef("https://creativecommons.org/licenses/by/4.0/")))
     g.add((ONTO, OWL.versionInfo, Literal("1.0")))
     g.add((ONTO, DCTERMS.created, Literal("2026-07-03", datatype=XSD.date)))
 
